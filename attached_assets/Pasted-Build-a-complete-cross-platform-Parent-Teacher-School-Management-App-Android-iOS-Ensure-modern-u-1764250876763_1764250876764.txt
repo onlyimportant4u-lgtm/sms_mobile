@@ -1,0 +1,70 @@
+Build a complete cross-platform Parent–Teacher School Management App (Android/iOS). Ensure modern, user-friendly design and real-life functionalities.
+
+1. Tech Stack
+   • Frontend: React Native (Expo) with TypeScript, Vite for bundling.
+   • Backend: Node.js + Express with TypeScript.
+   • Database: MongoDB (Mongoose ORM).
+   • Authentication: JWT, Google OAuth, OTP (via email/SMS).
+   • State Management: Redux Toolkit or React Query.
+
+2. Authentication & Security
+   • Secure login via Email/Password, OTP, Google Sign-In.
+   • Role-based access (Parent, Teacher, Admin).
+   • Encrypted API communication with HTTPS.
+   • Environment variables managed via `.env`.
+
+3. Role-Specific Dashboards
+   • Parents: Child’s attendance, grades, assignments, fee status, transport tracking.
+   • Teachers: Class schedule, attendance marking, homework upload, exam marks entry.
+   • Admins: Overview of staff, students, exams, announcements, fee collection.
+
+4. Communication & Notifications
+   • Real-time chat (WebSocket/Socket.IO) between parents and teachers.
+   • Group chats for class announcements.
+   • Event calendar synced with school activities.
+
+5. Academic Management
+   • Interactive timetable with drag-and-drop scheduling.
+   • Lesson plans and syllabus tracker with % completion.
+   • Homework/resource sharing with submission tracking.
+   • Exam setup, marks entry, automated grading (A1–E scale).
+   • Report card generation (PDF with school branding).
+
+6. Attendance & Tracking
+   • Teachers mark attendance directly from timetable.
+   • Parents view daily/weekly attendance reports.
+   • Alerts for absenteeism or low attendance trends.
+
+7. Examination & Results
+   • Exam type creation (Quarterly, Half-Yearly, Annual).
+   • Marks entry (subject-wise, theory/practical).
+   • Automated grading and rank calculation.
+   • Report card viewing and download (PDF).
+   • Performance analytics (charts, grade distribution, trends).
+
+9. Fee & Finance
+   • Parents view fee dues, payment history.
+   • Admins track fee collection and pending dues.
+
+10. Transport & Safety
+   • GPS bus tracking with live location (Google Maps API).
+   • Notifications for pickup/drop delays.
+
+12. Settings & Personalization
+   • Profile management (parent, student, teacher).
+   • Language preferences (multi-lingual support).
+   • Dark mode/light mode toggle.
+   • Notification preferences.
+
+13. UI/UX Guidelines
+   • Material Design 3 styling optimized for Android.
+   • Human Interface Guidelines for iOS.
+   • Bottom navigation tabs (Home, Academics, Communication, Profile).
+   • Responsive layouts for phones/tablets.
+   • Accessible design with proper labels and ARIA attributes.
+
+14. Backend Integration
+   • Modular microservices for Academics, Exams, Attendance, Communication.
+   • RESTful APIs with Express + TypeScript.
+   • MongoDB schema design for Students, Staff, Exams, Attendance, Fees.
+   • Offline mode for cached timetables, assignments, and grades.

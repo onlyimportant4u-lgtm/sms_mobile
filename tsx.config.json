@@ -1,0 +1,8 @@
+{
+  "tsx": {
+    "esbuild": {
+      "format": "esm"
+    }
+  }
+}
+

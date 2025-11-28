@@ -1,0 +1,19 @@
+export { User, IUser } from './User';
+export { Student, IStudent } from './Student';
+export { Class, IClass } from './Class';
+export { Timetable, ITimetable } from './Timetable';
+export { LessonPlan, ILessonPlan } from './LessonPlan';
+export { Assignment, IAssignment } from './Assignment';
+export { AssignmentSubmission, IAssignmentSubmission } from './AssignmentSubmission';
+export { Attendance, IAttendance } from './Attendance';
+export { Exam, IExam } from './Exam';
+export { ExamResult, IExamResult } from './ExamResult';
+export { Message, IMessage } from './Message';
+export { GroupChat, IGroupChat } from './GroupChat';
+export { Fee, IFee } from './Fee';
+export { Transport, ITransport } from './Transport';
+export { Notification, INotification } from './Notification';
+export { Announcement, IAnnouncement } from './Announcement';
+export { Event, IEvent } from './Event';
+export { OTP, IOTP } from './OTP';
+
